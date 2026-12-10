@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://ranjoooo.github.io/unblira/sitemap.xml
